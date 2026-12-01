@@ -1,6 +1,6 @@
 # Medical student burnout model: ML deployment exercise
 
-[![tests](https://github.com/AshrafSharifi/mental-health-api/actions/workflows/tests.yml/badge.svg)](https://github.com/AshrafSharifi/mental-health-api/actions/workflows/tests.yml)
+[![tests](https://github.com/AshrafSharifi/mentalhealth_api/actions/workflows/tests.yml/badge.svg)](https://github.com/AshrafSharifi/mentalhealth_api/actions/workflows/tests.yml)
 
 An end-to-end ML deployment exercise on a public dataset: a reproducible training script,
 a FastAPI service with input validation and SHAP explanations, automated tests, and a Docker image
